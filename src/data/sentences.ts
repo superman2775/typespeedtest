@@ -36,5 +36,7 @@ export const FUNNY_SENTENCES: readonly string[] = [
   'Why did the burglar hang his mugshot on the wall? To prove that he was framed!',
   'How many South Americans does it take to change a lightbulb? A Brazilian',
   'I think circles are pointless.',
+  'I tried to milk a cow today, but was unsuccessful. Udder failure.',
+  'What did the pirate say on his 80th birthday? Aye Matey!',
 ]
 

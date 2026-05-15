@@ -134,7 +134,7 @@ export function TypingTest() {
     <div className="test">
       <div className="testTop">
         <div className="segmented" role="group" aria-label="Timer">
-          {[30, 60, 120].map((s) => (
+          {[10, 15,30, 60, 120].map((s) => (
             <button
               key={s}
               type="button"

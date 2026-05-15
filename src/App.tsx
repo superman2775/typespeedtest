@@ -156,7 +156,7 @@ function App() {
                 <div className="card">
                   <div className="cardTitle">Live stats</div>
                   <p className="muted">
-                    WPM and accuracy update while you type, not after you’re
+                    WPM and accuracy update while you type, not after you're
                     done.
                   </p>
                 </div>
@@ -194,7 +194,7 @@ function App() {
         <footer className="footer">
           <div className="wrap footerInner">
             <div className="muted">
-              Built with React + Vite. Hostable on GitHub Pages.
+              Built by super_man2775 in Belgium. 
             </div>
             <a className="muted" href="#top">
               Back to top
