@@ -46,5 +46,10 @@ export const FUNNY_SENTENCES: readonly string[] = [
   'My friend keeps telling me "Cheer up. You are not stuck in a deep hole in the ground, filled with water." I know he means well.',
   'When I left school, I passed every one of my exams with the exception of Greek Mythology. It always was my achilles elbow',
   'Did you know you should always take an extra pair of pants golfing? Just in case you get a hole in one.',
+  'What do you call two guys hanging out by your window? Kurt & Rod.',
+  'My boss told me to have a good day. So I went home...',
+  'The invention of the wheel was what got things rolling',
+  'Do not tell secrets in corn fields. Too many ears around.',
+  'Did you hear the one about the giant pickle? He was kind of a big dill.',
 ]
 
