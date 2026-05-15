@@ -57,7 +57,6 @@ function App() {
           </a>
           <nav className="nav" aria-label="Primary">
             <a href="#how">How it works</a>
-            <a href="#test">Test</a>
             <button className="btn btnPrimary" type="button" onClick={scrollToTest}>
               Start
             </button>
@@ -92,14 +91,6 @@ function App() {
                   </a>
                 </div>
               </Reveal>
-
-              <Reveal delayMs={200}>
-                <ul className="heroBadges" aria-label="Highlights">
-                  <li>Mobile-friendly</li>
-                  <li>No account</li>
-                  <li>No ads</li>
-                </ul>
-              </Reveal>
             </div>
 
             <div className="heroPanel" aria-hidden="true">
@@ -116,15 +107,7 @@ function App() {
                   <span className="k">Time</span>
                   <span className="v">60s</span>
                 </div>
-                <div className="panelHint">Scroll to begin.</div>
-              </div>
-              <div className="heroDecor" aria-hidden="true">
-                <span className="dot d1">;</span>
-                <span className="dot d2">(</span>
-                <span className="dot d3">)</span>
-                <span className="dot d4">!</span>
-                <span className="dot d5">?</span>
-                <span className="dot d6">:</span>
+                <div className="panelHint">Gear up! Scroll to start your typing test.</div>
               </div>
             </div>
           </div>
