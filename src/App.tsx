@@ -73,8 +73,7 @@ function App() {
               </Reveal>
               <Reveal delayMs={80}>
                 <p className="lead">
-                  A clean, tiny typing speed test with silly sentences and
-                  serious stats.
+                  A fun and simple typing test for training your speed, or proving to your friends that you have the fastest fingers!
                 </p>
               </Reveal>
               <Reveal delayMs={140}>
