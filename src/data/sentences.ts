@@ -42,5 +42,9 @@ export const FUNNY_SENTENCES: readonly string[] = [
   'A man was caught stealing in a supermarket today while balanced on the shoulders of a couple of vampires. He was charged with shoplifting on two counts.',
   'I adopted my dog from a blacksmith. As soon as we got home he made a bolt for the door.',
   'Some people eat light bulbs. They say it is a nice light snack.',
+  'What is E.T. short for? He only got little legs.',
+  'My friend keeps telling me "Cheer up. You are not stuck in a deep hole in the ground, filled with water." I know he means well.',
+  'When I left school, I passed every one of my exams with the exception of Greek Mythology. It always was my achilles elbow',
+  'Did you know you should always take an extra pair of pants golfing? Just in case you get a hole in one.',
 ]
 

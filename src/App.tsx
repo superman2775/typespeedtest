@@ -177,7 +177,10 @@ function App() {
         <footer className="footer">
           <div className="wrap footerInner">
             <div className="muted">
-              Built by super_man2775 in Belgium. 
+              Built by super_man2775 in Belgium.
+            </div>
+            <div className="muted">
+              Jokes by <a href="https://icanhazdadjoke.com/">icanhazdadjoke.com</a>.
             </div>
             <a className="muted" href="#top">
               Back to top
