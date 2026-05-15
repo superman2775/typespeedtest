@@ -1,3 +1,4 @@
+//this is where the magic happens. or yeh not really magic, just a typing test...
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { FUNNY_SENTENCES } from '../data/sentences'
 

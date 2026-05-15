@@ -1,3 +1,4 @@
+//this is for the animations
 import { useEffect, useId, useRef, useState } from 'react'
 
 type RevealProps = {

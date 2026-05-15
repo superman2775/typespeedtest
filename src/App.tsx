@@ -1,3 +1,4 @@
+//this is kinda the main file, it contains the html of the home page.
 import './App.css'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { TypingTest } from './components/TypingTest'

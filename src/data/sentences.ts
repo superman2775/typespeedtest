@@ -1,3 +1,4 @@
+//these are the sentences you need to type, i got them from https://icanhazdadjoke.com/
 export const FUNNY_SENTENCES: readonly string[] = [
   'What do you call a fly without wings? A walk.',
   'I have deleted the phone numbers of all the Germans I know from my mobile phone. Now it is Hans free.',
