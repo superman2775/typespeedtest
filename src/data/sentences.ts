@@ -38,5 +38,8 @@ export const FUNNY_SENTENCES: readonly string[] = [
   'I think circles are pointless.',
   'I tried to milk a cow today, but was unsuccessful. Udder failure.',
   'What did the pirate say on his 80th birthday? Aye Matey!',
+  'A man was caught stealing in a supermarket today while balanced on the shoulders of a couple of vampires. He was charged with shoplifting on two counts.',
+  'I adopted my dog from a blacksmith. As soon as we got home he made a bolt for the door.',
+  'Some people eat light bulbs. They say it is a nice light snack.',
 ]
 
